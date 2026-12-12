@@ -1,0 +1,89 @@
+# ---- data, audio, raw corpora (never committed) ----
+/ear1/
+/ear1.zip
+/data/
+/hyps/
+/logs/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.safetensors
+*.tar.gz
+*.tgz
+*.zip
+*.jsonl
+*.rttm
+*.log
+
+# ---- Python / tooling ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.bak*
+*.orig
+*.swp
+.DS_Store
+
+# ---- secrets (defensive) ----
+.env
+.env.*
+*token*
+!mtasr/**/*token*.py
+*.pem
+*.key
+.netrc
+
+# ---- environments: keep only pin lists, checksums and small install scripts ----
+/envs/*
+!/envs/manifest/
+!/envs/*/
+/envs/*/*
+!/envs/manifest/*
+!/envs/*/install.sh
+!/envs/diarizen/constraints_local.txt
+!/envs/diarizen/req_local.txt
+/envs/models/
+
+# ---- tests: keep code and small fixtures only (audio + expected transcripts excluded) ----
+/tests/**/expected/
+
+# ---- results: only top-level summaries of phase-2 experiments ----
+/results/*
+!/results/phase2/
+/results/phase2/*
+!/results/phase2/*/
+/results/phase2/*/*
+!/results/phase2/*/*.md
+!/results/phase2/*/*.csv
+!/results/phase2/validation/*.json
+# never: caches, hyps, audio, per-segment dumps, scored dirs
+/results/phase2/cache/
+/results/phase2/*/cache/
+/results/phase2/*/*segments*.csv
+/results/phase2/*/*voter*.csv
+/results/phase2/*/*_rows.csv
+/results/phase2/*/gpu_samples.csv
+/results/phase2/*/interp_reference_pairs.csv
+/results/phase2/*/continuations.csv
+/results/phase2/*/dev_decisions.csv
+/results/phase2/*/examples.csv
+/results/phase2/*/operations_log.csv
+# contain transcript excerpts of the recordings
+/results/phase2/r20c/results.md
+/results/phase2/reattribute_sens/results.md
+/results/phase2/reattribute_sens/moved_segments_ORACLE.csv

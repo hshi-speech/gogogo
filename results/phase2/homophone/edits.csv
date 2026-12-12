@@ -1,0 +1,97 @@
+system,anchor,recording,config,selection,n_edits,n_edited_segments,or_fixed,or_broke,or_wrong2wrong,or_on_ins,or_unaligned,examples
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-tl-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__lex-t-rzero-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-tl-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,cons-t-k2-token,LOSO,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf__cons-t-token-loso,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,cons-t-k2-token,LOSO,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,lex-tl-f10000-n2-rzero,fixed representative,22,14,0,15,7,0,0,加->价; 个->格; 加->价; 个->格; 是->始; 是->时; 拿->那; 架->加; 枪->强; 架->加; 枪->强; 个->各; 中->种; 是->时; 是->时
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,lex-tl-f10000-n2-rzero,fixed representative,20,12,0,15,5,0,0,是->时; 架->加; 枪->强; 架->加; 枪->强; 是->时; 是->时; 是->时; 是->时; 是->实; 先->现; 干->敢; 是->实; 先->现; 弹->但
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,lex-tl-f10000-n2-rzero,fixed representative,22,13,0,11,8,3,0,是->十; 去->取; 德->得; 去->取; 德->得; 哥->个; 是->实; 是->施; 是->实; 时->施; 是->时; 是->时; 去->取; 的->得; 是->时
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,lex-tl-f10000-n2-rzero,fixed representative,22,16,0,8,11,3,0,是->十; 儿->而; 是->时; 哥->个; 是->实; 是->施; 去->取; 的->得; 是->时; 是->时; 是->时; 火->获; 的->得; 是->时; 去->取
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,lex-tl-f10000-n2-rzero,fixed representative,17,11,0,17,0,0,0,是->时; 去->取; 的->得; 住->主; 人->任; 住->主; 人->任; 回->会; 一->议; 是->时; 拿->那; 是->时; 是->时; 是->使; 是->使
+moss-hf__lex-tl-f10000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,lex-tl-f10000-n2-rzero,fixed representative,19,12,0,19,0,0,0,是->时; 去->取; 的->得; 住->主; 人->任; 住->主; 人->任; 回->会; 一->议; 是->时; 是->时; 七->期; 拿->那; 是->时; 是->时
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,lex-t-f1000-n2-rzero,fixed representative,22,15,0,16,5,1,0,夹->家; 个->各; 加->家; 出->初; 小->晓; 的->得; 小->晓; 的->得; 封->锋; 颗->科; 个->各; 没->枚; 加->家; 小->晓; 的->得
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,lex-t-f1000-n2-rzero,fixed representative,26,18,0,19,7,0,0,跟->根; 跟->根; 夹->家; 个->各; 夹->家; 是->市; 出->初; 小->晓; 的->得; 小->晓; 的->得; 颗->科; 没->枚; 是->事; 小->晓
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,lex-t-f1000-n2-rzero,fixed representative,22,15,1,9,7,5,0,杀->沙; 是->市; 是->士; 不->步; 是->市; 是->逝; 是->世; 小->晓; 的->得; 是->事; 时->实; 代->带; 小->晓; 的->得; 不->部
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,lex-t-f1000-n2-rzero,fixed representative,17,15,0,10,3,4,0,是->士; 不->步; 儿->而; 是->市; 是->市; 是->逝; 是->世; 不->部; 代->带; 世->市; 不->部; 食->时; 不->部; 不->部; 是->逝
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,lex-t-f1000-n2-rzero,fixed representative,19,14,1,15,3,0,0,的->得; 里->礼; 不->部; 锁->所; 的->得; 锁->所; 的->得; 到->道; 到->道; 不->部; 是->似; 是->世; 小->晓; 的->得; 不->部
+moss-hf__lex-t-f1000-n2-rzero,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,lex-t-f1000-n2-rzero,fixed representative,18,12,0,15,2,1,0,是->市; 里->礼; 不->部; 不->部; 锁->所; 的->得; 到->道; 到->道; 是->似; 是->世; 小->晓; 的->得; 小->晓; 的->得; 是->适
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,cons-tl-k3-token,fixed representative,5,5,0,2,1,2,0,是->始; 那->哪; 拿->那; 那->哪; 六->留
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,cons-tl-k3-token,fixed representative,5,5,1,2,1,1,0,哪->那; 那->哪; 哪->那; 可->颗; 时->始
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,cons-tl-k3-token,fixed representative,16,10,0,7,4,5,0,统->同; 一->意; 哥->个; 哪->那; 哪->那; 哪->那; 哪->那; 哪->那; 第->地; 二->儿; 哪->那; 卧->我; 底->弟; 卧->我; 底->弟
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,cons-tl-k3-token,fixed representative,4,4,0,4,0,0,0,哥->个; 哪->那; 哪->那; 哪->那
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,cons-tl-k3-token,fixed representative,6,4,0,2,4,0,0,部->不; 降->讲; 降->讲; 降->讲; 降->讲; 以->一
+moss-hf__cons-tl-k3-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,cons-tl-k3-token,fixed representative,7,5,0,6,1,0,0,部->不; 哪->那; 以->一; 十->事; 二->儿; 一->衣; 斧->服
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_D1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-1_R1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_D1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260909-6_R1,cons-t-k2-token,fixed representative,1,1,1,0,0,0,0,世->是
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_D1,cons-t-k2-token,fixed representative,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf__cons-t-k2-token,moss-reattr__split+centroid-m0.05-nonovlonly,20260915-6_R1,cons-t-k2-token,fixed representative,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-tl-rzero-loso,moss_transcribe_diarize,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__lex-t-rzero-loso,moss_transcribe_diarize,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260915-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-tl-token-loso,moss_transcribe_diarize,20260915-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260909-1_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260909-1_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260909-6_D1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260909-6_R1,noop,LOSO,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260915-6_D1,cons-t-k2-token,LOSO,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf-base__cons-t-token-loso,moss_transcribe_diarize,20260915-6_R1,cons-t-k2-token,LOSO,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260909-1_D1,lex-tl-f10000-n2-rzero,fixed representative,22,14,0,15,7,0,0,加->价; 个->格; 加->价; 个->格; 是->始; 是->时; 拿->那; 架->加; 枪->强; 架->加; 枪->强; 个->各; 中->种; 是->时; 是->时
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260909-1_R1,lex-tl-f10000-n2-rzero,fixed representative,20,12,0,15,5,0,0,是->时; 架->加; 枪->强; 架->加; 枪->强; 是->时; 是->时; 是->时; 是->时; 是->实; 先->现; 干->敢; 是->实; 先->现; 弹->但
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260909-6_D1,lex-tl-f10000-n2-rzero,fixed representative,22,13,0,11,5,6,0,是->十; 去->取; 德->得; 去->取; 德->得; 哥->个; 是->实; 是->施; 是->实; 时->施; 是->时; 是->时; 去->取; 的->得; 是->时
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260909-6_R1,lex-tl-f10000-n2-rzero,fixed representative,22,16,0,8,11,3,0,是->十; 儿->而; 是->时; 哥->个; 是->实; 是->施; 去->取; 的->得; 是->时; 是->时; 是->时; 火->获; 的->得; 是->时; 去->取
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260915-6_D1,lex-tl-f10000-n2-rzero,fixed representative,17,11,0,17,0,0,0,是->时; 去->取; 的->得; 住->主; 人->任; 住->主; 人->任; 回->会; 一->议; 是->时; 拿->那; 是->时; 是->时; 是->使; 是->使
+moss-hf-base__lex-tl-f10000-n2-rzero,moss_transcribe_diarize,20260915-6_R1,lex-tl-f10000-n2-rzero,fixed representative,19,12,0,19,0,0,0,是->时; 去->取; 的->得; 住->主; 人->任; 住->主; 人->任; 回->会; 一->议; 是->时; 是->时; 七->期; 拿->那; 是->时; 是->时
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260909-1_D1,lex-t-f1000-n2-rzero,fixed representative,22,15,0,16,5,1,0,夹->家; 个->各; 加->家; 出->初; 小->晓; 的->得; 小->晓; 的->得; 封->锋; 颗->科; 个->各; 没->枚; 加->家; 小->晓; 的->得
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260909-1_R1,lex-t-f1000-n2-rzero,fixed representative,26,18,0,19,7,0,0,跟->根; 跟->根; 夹->家; 个->各; 夹->家; 是->市; 出->初; 小->晓; 的->得; 小->晓; 的->得; 颗->科; 没->枚; 是->事; 小->晓
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260909-6_D1,lex-t-f1000-n2-rzero,fixed representative,22,15,1,9,6,6,0,杀->沙; 是->市; 是->士; 不->步; 是->市; 是->逝; 是->世; 小->晓; 的->得; 是->事; 时->实; 代->带; 小->晓; 的->得; 不->部
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260909-6_R1,lex-t-f1000-n2-rzero,fixed representative,17,15,0,9,4,4,0,是->士; 不->步; 儿->而; 是->市; 是->市; 是->逝; 是->世; 不->部; 代->带; 世->市; 不->部; 食->时; 不->部; 不->部; 是->逝
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260915-6_D1,lex-t-f1000-n2-rzero,fixed representative,19,14,1,15,3,0,0,的->得; 里->礼; 不->部; 锁->所; 的->得; 锁->所; 的->得; 到->道; 到->道; 不->部; 是->似; 是->世; 小->晓; 的->得; 不->部
+moss-hf-base__lex-t-f1000-n2-rzero,moss_transcribe_diarize,20260915-6_R1,lex-t-f1000-n2-rzero,fixed representative,18,12,0,15,2,1,0,是->市; 里->礼; 不->部; 不->部; 锁->所; 的->得; 到->道; 到->道; 是->似; 是->世; 小->晓; 的->得; 小->晓; 的->得; 是->适
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260909-1_D1,cons-tl-k3-token,fixed representative,5,5,0,2,1,2,0,是->始; 那->哪; 拿->那; 那->哪; 六->留
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260909-1_R1,cons-tl-k3-token,fixed representative,5,5,1,2,1,1,0,哪->那; 那->哪; 哪->那; 可->颗; 时->始
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260909-6_D1,cons-tl-k3-token,fixed representative,16,10,0,7,4,5,0,统->同; 一->意; 哥->个; 哪->那; 哪->那; 哪->那; 哪->那; 哪->那; 第->地; 二->儿; 哪->那; 卧->我; 底->弟; 卧->我; 底->弟
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260909-6_R1,cons-tl-k3-token,fixed representative,4,4,0,3,1,0,0,哥->个; 哪->那; 哪->那; 哪->那
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260915-6_D1,cons-tl-k3-token,fixed representative,6,4,0,2,4,0,0,部->不; 降->讲; 降->讲; 降->讲; 降->讲; 以->一
+moss-hf-base__cons-tl-k3-token,moss_transcribe_diarize,20260915-6_R1,cons-tl-k3-token,fixed representative,7,5,0,6,1,0,0,部->不; 哪->那; 以->一; 十->事; 二->儿; 一->衣; 斧->服
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260909-1_D1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260909-1_R1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260909-6_D1,cons-t-k2-token,fixed representative,0,0,0,0,0,0,0,
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260909-6_R1,cons-t-k2-token,fixed representative,1,1,1,0,0,0,0,世->是
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260915-6_D1,cons-t-k2-token,fixed representative,2,2,0,2,0,0,0,部->不; 道->到
+moss-hf-base__cons-t-k2-token,moss_transcribe_diarize,20260915-6_R1,cons-t-k2-token,fixed representative,2,2,0,2,0,0,0,部->不; 道->到

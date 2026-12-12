@@ -1,0 +1,19 @@
+einops
+flit
+h5py
+joblib
+joblib
+librosa
+matplotlib
+numpy==1.26.4
+openpyxl # for saving results to excel
+pandas
+pyyaml
+scipy
+soundfile
+tabulate
+toml
+torchinfo
+tqdm
+accelerate==1.6.0
+thop

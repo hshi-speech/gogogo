@@ -1,0 +1,10 @@
+# embcluster diarizer with spectral clustering (row-pruned cosine affinity, top 10% per row)
+diarizer:
+  name: embcluster
+  kwargs: {embedder: eres2netv2_zh, cluster: spectral, p_keep: 0.1}
+asr:
+  name: paraformer
+  kwargs: {batch_size: 32}
+separator: {name: none, kwargs: {}}
+segments: {max_gap: 0.5, max_len: 30.0, min_len: 0.2}
+out: results

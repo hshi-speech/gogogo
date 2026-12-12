@@ -1,0 +1,6 @@
+family,LOSO_D1,LOSO_R1,selected,LOSO_selfovl_s
+base (no constraint),34.725228334548206,36.58628049604554,20260909-1:split+A-m0; 20260909-6:split+A-m0.075; 20260915-6:split+A-m0,54.96000000000049
+noselfovl0.2,34.81987729316825,36.63269509207072,20260909-1:split+A-m0.025-noselfovl0.2; 20260909-6:split+A-m0.075-noselfovl0.2; 20260915-6:split+A-m0-noselfovl0.2,41.13000000000012
+noselfovl0,34.97489922292262,36.75094797222201,20260909-1:split+A-m0-noselfovl0; 20260909-6:split+A-m0.075-noselfovl0; 20260915-6:split+A-m0-noselfovl0,39.15000000000046
+split+centroid noselfovl0.2,34.73470703374566,36.58688818579869,20260909-1:split(noselfovl0.2)+A-m0.025-noselfovl0.2; 20260909-6:split(noselfovl0.2)+A-m0.075-noselfovl0.2; 20260915-6:split(noselfovl0.2)+A-m0.025-noselfovl0.2,40.830000000000055
+split+centroid noselfovl0,34.92042557455002,36.75094797222201,20260909-1:split(noselfovl0)+A-m0-noselfovl0; 20260909-6:split(noselfovl0)+A-m0.075-noselfovl0; 20260915-6:split(noselfovl0)+A-m0-noselfovl0,39.050000000000324

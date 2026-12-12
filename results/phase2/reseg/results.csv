@@ -1,0 +1,73 @@
+system,type,d_min,recording,cpCER,n_splits
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260909-1_D1,29.398,0
+ORACLE-bestk,ORACLE,0.5,20260909-1_D1,29.385,1
+ORACLE-select-TP,ORACLE,0.5,20260909-1_D1,29.398,0
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260909-1_D1,30.129,9
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260909-1_R1,28.243,0
+ORACLE-bestk,ORACLE,0.5,20260909-1_R1,28.124,1
+ORACLE-select-TP,ORACLE,0.5,20260909-1_R1,28.124,1
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260909-1_R1,28.549,3
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260909-6_D1,48.005,0
+ORACLE-bestk,ORACLE,0.5,20260909-6_D1,47.501,7
+ORACLE-select-TP,ORACLE,0.5,20260909-6_D1,47.487,4
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260909-6_D1,47.991,13
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260909-6_R1,53.82,0
+ORACLE-bestk,ORACLE,0.5,20260909-6_R1,53.493,5
+ORACLE-select-TP,ORACLE,0.5,20260909-6_R1,53.616,5
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260909-6_R1,53.806,10
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260915-6_D1,19.915,0
+ORACLE-bestk,ORACLE,0.5,20260915-6_D1,19.915,0
+ORACLE-select-TP,ORACLE,0.5,20260915-6_D1,19.915,0
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260915-6_D1,20.317,5
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.5,20260915-6_R1,14.915,0
+ORACLE-bestk,ORACLE,0.5,20260915-6_R1,14.831,1
+ORACLE-select-TP,ORACLE,0.5,20260915-6_R1,14.841,1
+TP-all,ref-free diagnostic (not the registered grid),0.5,20260915-6_R1,15.085,3
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260909-1_D1,29.398,0
+ORACLE-bestk,ORACLE,0.8,20260909-1_D1,29.398,0
+ORACLE-select-TP,ORACLE,0.8,20260909-1_D1,29.398,0
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260909-1_D1,29.624,3
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260909-1_R1,28.243,0
+ORACLE-bestk,ORACLE,0.8,20260909-1_R1,28.124,1
+ORACLE-select-TP,ORACLE,0.8,20260909-1_R1,28.124,1
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260909-1_R1,28.336,2
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260909-6_D1,48.005,0
+ORACLE-bestk,ORACLE,0.8,20260909-6_D1,47.501,3
+ORACLE-select-TP,ORACLE,0.8,20260909-6_D1,47.515,3
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260909-6_D1,47.664,5
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260909-6_R1,53.82,0
+ORACLE-bestk,ORACLE,0.8,20260909-6_R1,53.82,0
+ORACLE-select-TP,ORACLE,0.8,20260909-6_R1,53.82,0
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260909-6_R1,53.82,0
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260915-6_D1,19.915,0
+ORACLE-bestk,ORACLE,0.8,20260915-6_D1,19.915,0
+ORACLE-select-TP,ORACLE,0.8,20260915-6_D1,19.915,0
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260915-6_D1,20.0,1
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),0.8,20260915-6_R1,14.915,0
+ORACLE-bestk,ORACLE,0.8,20260915-6_R1,14.831,1
+ORACLE-select-TP,ORACLE,0.8,20260915-6_R1,14.841,1
+TP-all,ref-free diagnostic (not the registered grid),0.8,20260915-6_R1,15.032,2
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260909-1_D1,29.398,0
+ORACLE-bestk,ORACLE,1.2,20260909-1_D1,29.398,0
+ORACLE-select-TP,ORACLE,1.2,20260909-1_D1,29.398,0
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260909-1_D1,29.398,0
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260909-1_R1,28.243,0
+ORACLE-bestk,ORACLE,1.2,20260909-1_R1,28.124,1
+ORACLE-select-TP,ORACLE,1.2,20260909-1_R1,28.124,1
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260909-1_R1,28.124,1
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260909-6_D1,48.005,0
+ORACLE-bestk,ORACLE,1.2,20260909-6_D1,47.501,3
+ORACLE-select-TP,ORACLE,1.2,20260909-6_D1,47.515,3
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260909-6_D1,47.515,3
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260909-6_R1,53.82,0
+ORACLE-bestk,ORACLE,1.2,20260909-6_R1,53.82,0
+ORACLE-select-TP,ORACLE,1.2,20260909-6_R1,53.82,0
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260909-6_R1,53.82,0
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260915-6_D1,19.915,0
+ORACLE-bestk,ORACLE,1.2,20260915-6_D1,19.915,0
+ORACLE-select-TP,ORACLE,1.2,20260915-6_D1,19.915,0
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260915-6_D1,19.915,0
+moss-diarg__nemotron3__beam2__M3-diar+c0.05,base (adopted best),1.2,20260915-6_R1,14.915,0
+ORACLE-bestk,ORACLE,1.2,20260915-6_R1,14.915,0
+ORACLE-select-TP,ORACLE,1.2,20260915-6_R1,14.915,0
+TP-all,ref-free diagnostic (not the registered grid),1.2,20260915-6_R1,15.106,1

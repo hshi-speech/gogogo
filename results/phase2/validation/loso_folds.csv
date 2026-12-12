@@ -1,0 +1,13 @@
+pool,heldout,chosen,train_crit,runner_up,runner_up_gap,D1,R1
+whole pool (excl. ORACLE + LOSO-composite rows),20260909-1,moss-fefuse__v6-F2-w3,33.216861480019084,moss-pf__beam2__M3stream__A-m0__M1__none,0.021377020124440094,28.33621033063338,27.552781835081664
+whole pool (excl. ORACLE + LOSO-composite rows),20260909-6,moss-fefuse__v6-F2-w3,22.41040871796153,moss-fefuse__v8-F2-w3,0.1302993434045554,46.79286395206319,52.321939261882065
+whole pool (excl. ORACLE + LOSO-composite rows),20260915-6,moss-fefuse__v8-F2-w3,38.71954250091948,moss-fefuse__v6-F2-w3,0.03140634399559161,18.879492600422836,15.274841437632137
+"whole pool, also excl. composite-built rows (*loso*)",20260909-1,moss-fefuse__v6-F2-w3,33.216861480019084,moss-pf__beam2__M3stream__A-m0__M1__none,0.021377020124440094,28.33621033063338,27.552781835081664
+"whole pool, also excl. composite-built rows (*loso*)",20260909-6,moss-fefuse__v6-F2-w3,22.41040871796153,moss-fefuse__v8-F2-w3,0.1302993434045554,46.79286395206319,52.321939261882065
+"whole pool, also excl. composite-built rows (*loso*)",20260915-6,moss-fefuse__v8-F2-w3,38.71954250091948,moss-fefuse__v6-F2-w3,0.03140634399559161,18.879492600422836,15.274841437632137
+adoption chain (7 systems),20260909-1,moss-fefuse__v6-F2-w3,33.216861480019084,moss-asrens2__ovldom__B-dom80,0.44093100129303053,28.33621033063338,27.552781835081664
+adoption chain (7 systems),20260909-6,moss-fefuse__v6-F2-w3,22.41040871796153,moss-asrens2__ovldom__B-dom80,0.2990524998434907,46.79286395206319,52.321939261882065
+adoption chain (7 systems),20260915-6,moss-fefuse__v6-F2-w3,38.75094884491507,moss-asrens2__ovldom__B-dom80,0.5867065455339855,18.76321353065539,14.989429175475689
+"LOSO-honest pool (tuned rows -> their LOSO composites, + all composite rows)",20260909-1,moss-fefuse__v6-loso-F2,33.216861480019084,moss-fefuse__v8-F2-w3,0.03913997856179918,28.734563802947815,27.911299960164655
+"LOSO-honest pool (tuned rows -> their LOSO composites, + all composite rows)",20260909-6,moss-fefuse__v8-F2-w3,22.540708061366086,moss-fefuse__v6-F1-t2,0.014150110480624534,46.64306141903854,52.22661037723001
+"LOSO-honest pool (tuned rows -> their LOSO composites, + all composite rows)",20260915-6,moss-fefuse__v8-F2-w3,38.71954250091948,moss-fefuse__v6-F1-t2,0.18921292648608556,18.879492600422836,15.274841437632137

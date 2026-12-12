@@ -1,0 +1,13 @@
+margin,tol,moves,n,n_clean_label,ORACLE_acc_%
+0.025,0.2,create self-overlap,46,9,66.66666666666667
+0.025,0.2,no self-overlap,214,78,76.92307692307692
+0.025,0.0,create self-overlap,71,17,76.47058823529412
+0.025,0.0,no self-overlap,189,70,75.71428571428571
+0.05,0.2,create self-overlap,34,6,83.33333333333333
+0.05,0.2,no self-overlap,164,64,81.25
+0.05,0.0,create self-overlap,55,12,91.66666666666667
+0.05,0.0,no self-overlap,143,58,79.3103448275862
+0.075,0.2,create self-overlap,22,5,80.0
+0.075,0.2,no self-overlap,110,43,88.37209302325581
+0.075,0.0,create self-overlap,38,11,90.9090909090909
+0.075,0.0,no self-overlap,94,37,86.48648648648648

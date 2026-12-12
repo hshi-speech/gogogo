@@ -1,0 +1,17 @@
+# Baseline: CAM++ diarization (ModelScope) + SeACo-Paraformer ASR, no separation.
+diarizer:
+  name: funasr_campplus
+  kwargs: {}
+asr:
+  name: paraformer
+  kwargs:
+    batch_size: 32
+separator:
+  name: none
+  kwargs: {}
+num_speakers: auto          # auto | oracle | <int>
+segments:                   # post-processing between diarization and ASR
+  max_gap: 0.5              # merge same-speaker segments with gap < 0.5 s
+  max_len: 30.0             # split segments longer than 30 s (ASR input only)
+  min_len: 0.2              # drop segments shorter than 0.2 s
+out: results

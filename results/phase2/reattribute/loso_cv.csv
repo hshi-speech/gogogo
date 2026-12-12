@@ -1,0 +1,47 @@
+family,device,CV_cpCER,MOSS,selected
+centroid,D1,38.53861834515527,38.72220196436364,20260909-1:centroid-m0.05; 20260909-6:centroid-m0.15; 20260915-6:centroid-m0.05
+centroid,R1,38.49575899152031,37.83147366742579,20260909-1:centroid-m0.05; 20260909-6:centroid-m0.15; 20260915-6:centroid-m0.10
+recluster-k,D1,86.0543851585248,38.72220196436364,20260909-1:recluster-k; 20260909-6:recluster-k; 20260915-6:recluster-k
+recluster-k,R1,67.00871204853277,37.83147366742579,20260909-1:recluster-k; 20260909-6:recluster-k; 20260915-6:recluster-k
+recluster-thr,D1,56.74006631867058,38.72220196436364,20260909-1:recluster-thr0.6; 20260909-6:recluster-thr0.7; 20260915-6:recluster-thr0.6
+recluster-thr,R1,59.26565242499703,37.83147366742579,20260909-1:recluster-thr0.6; 20260909-6:recluster-thr0.7; 20260915-6:recluster-thr0.6
+merge,D1,63.980636695433816,38.72220196436364,20260909-1:merge-t0.6; 20260909-6:merge-t0.7; 20260915-6:merge-t0.7
+merge,R1,60.70105769301771,37.83147366742579,20260909-1:merge-t0.6; 20260909-6:merge-t0.6; 20260915-6:merge-t0.6
+split,D1,36.51147973457563,38.72220196436364,20260909-1:split; 20260909-6:split; 20260915-6:split
+split,R1,37.95097970912012,37.83147366742579,20260909-1:split; 20260909-6:split; 20260915-6:split
+centroid-fullemb,D1,38.66660771806707,38.72220196436364,20260909-1:centroid-m0.05-fullemb; 20260909-6:centroid-m0.15-fullemb; 20260915-6:centroid-m0.05-fullemb
+centroid-fullemb,R1,38.70560733607377,37.83147366742579,20260909-1:centroid-m0.05-fullemb; 20260909-6:centroid-m0.15-fullemb; 20260915-6:centroid-m0.05-fullemb
+recluster-k-fullemb,D1,85.98114996413325,38.72220196436364,20260909-1:recluster-k-fullemb; 20260909-6:recluster-k-fullemb; 20260915-6:recluster-k-fullemb
+recluster-k-fullemb,R1,84.27689423771652,37.83147366742579,20260909-1:recluster-k-fullemb; 20260909-6:recluster-k-fullemb; 20260915-6:recluster-k-fullemb
+recluster-thr-fullemb,D1,58.93456563336675,38.72220196436364,20260909-1:recluster-thr0.6-fullemb; 20260909-6:recluster-thr0.7-fullemb; 20260915-6:recluster-thr0.6-fullemb
+recluster-thr-fullemb,R1,63.482617762757286,37.83147366742579,20260909-1:recluster-thr0.6-fullemb; 20260909-6:recluster-thr0.7-fullemb; 20260915-6:recluster-thr0.6-fullemb
+merge-fullemb,D1,63.980636695433816,38.72220196436364,20260909-1:merge-t0.6-fullemb; 20260909-6:merge-t0.6-fullemb; 20260915-6:merge-t0.6-fullemb
+merge-fullemb,R1,60.70105769301771,37.83147366742579,20260909-1:merge-t0.6-fullemb; 20260909-6:merge-t0.6-fullemb; 20260915-6:merge-t0.6-fullemb
+split-fullemb,D1,36.68397962108887,38.72220196436364,20260909-1:split-fullemb; 20260909-6:split-fullemb; 20260915-6:split-fullemb
+split-fullemb,R1,37.84475211650294,37.83147366742579,20260909-1:split-fullemb; 20260909-6:split-fullemb; 20260915-6:split-fullemb
+centroid-campp,D1,39.116359668599735,38.72220196436364,20260909-1:centroid-m0.05-campp; 20260909-6:centroid-m0.15-campp; 20260915-6:centroid-m0.05-campp
+centroid-campp,R1,38.58777622647378,37.83147366742579,20260909-1:centroid-m0.05-campp; 20260909-6:centroid-m0.15-campp; 20260915-6:centroid-m0.05-campp
+recluster-k-campp,D1,85.98459067901976,38.72220196436364,20260909-1:recluster-k-campp; 20260909-6:recluster-k-campp; 20260915-6:recluster-k-campp
+recluster-k-campp,R1,84.24521255377829,37.83147366742579,20260909-1:recluster-k-campp; 20260909-6:recluster-k-campp; 20260915-6:recluster-k-campp
+recluster-thr-campp,D1,68.41137662351838,38.72220196436364,20260909-1:recluster-thr0.5-campp; 20260909-6:recluster-thr0.7-campp; 20260915-6:recluster-thr0.5-campp
+recluster-thr-campp,R1,55.46165629474431,37.83147366742579,20260909-1:recluster-thr0.6-campp; 20260909-6:recluster-thr0.6-campp; 20260915-6:recluster-thr0.6-campp
+merge-campp,D1,63.980636695433816,38.72220196436364,20260909-1:merge-t0.6-campp; 20260909-6:merge-t0.6-campp; 20260915-6:merge-t0.6-campp
+merge-campp,R1,60.70105769301771,37.83147366742579,20260909-1:merge-t0.6-campp; 20260909-6:merge-t0.7-campp; 20260915-6:merge-t0.7-campp
+split-campp,D1,36.87009791969525,38.72220196436364,20260909-1:split-campp; 20260909-6:split-campp; 20260915-6:split-campp
+split-campp,R1,37.78721217050197,37.83147366742579,20260909-1:split-campp; 20260909-6:split-campp; 20260915-6:split-campp
+centroid-campp-fullemb,D1,39.16580762621748,38.72220196436364,20260909-1:centroid-m0.05-campp-fullemb; 20260909-6:centroid-m0.15-campp-fullemb; 20260915-6:centroid-m0.10-campp-fullemb
+centroid-campp-fullemb,R1,38.79763074395338,37.83147366742579,20260909-1:centroid-m0.15-campp-fullemb; 20260909-6:centroid-m0.15-campp-fullemb; 20260915-6:centroid-m0.05-campp-fullemb
+recluster-k-campp-fullemb,D1,86.13578645770241,38.72220196436364,20260909-1:recluster-k-campp-fullemb; 20260909-6:recluster-k-campp-fullemb; 20260915-6:recluster-k-campp-fullemb
+recluster-k-campp-fullemb,R1,84.06222840063643,37.83147366742579,20260909-1:recluster-k-campp-fullemb; 20260909-6:recluster-k-campp-fullemb; 20260915-6:recluster-k-campp-fullemb
+recluster-thr-campp-fullemb,D1,67.25072769845197,38.72220196436364,20260909-1:recluster-thr0.5-campp-fullemb; 20260909-6:recluster-thr0.6-campp-fullemb; 20260915-6:recluster-thr0.5-campp-fullemb
+recluster-thr-campp-fullemb,R1,59.18017542997618,37.83147366742579,20260909-1:recluster-thr0.6-campp-fullemb; 20260909-6:recluster-thr0.6-campp-fullemb; 20260915-6:recluster-thr0.6-campp-fullemb
+merge-campp-fullemb,D1,65.9679779073136,38.72220196436364,20260909-1:merge-t0.6-campp-fullemb; 20260909-6:merge-t0.7-campp-fullemb; 20260915-6:merge-t0.7-campp-fullemb
+merge-campp-fullemb,R1,60.692205393632946,37.83147366742579,20260909-1:merge-t0.7-campp-fullemb; 20260909-6:merge-t0.7-campp-fullemb; 20260915-6:merge-t0.7-campp-fullemb
+split-campp-fullemb,D1,36.94272945085872,38.72220196436364,20260909-1:split-campp-fullemb; 20260909-6:split-campp-fullemb; 20260915-6:split-campp-fullemb
+split-campp-fullemb,R1,37.86688286496485,37.83147366742579,20260909-1:split-campp-fullemb; 20260909-6:split-campp-fullemb; 20260915-6:split-campp-fullemb
+centroid-nonovlonly,D1,36.84578755019457,38.72220196436364,20260909-1:centroid-m0.05-nonovlonly; 20260909-6:centroid-m0.05-nonovlonly; 20260915-6:centroid-m0.05-nonovlonly
+centroid-nonovlonly,R1,36.88796642491734,37.83147366742579,20260909-1:centroid-m0.05-nonovlonly; 20260909-6:centroid-m0.10-nonovlonly; 20260915-6:centroid-m0.05-nonovlonly
+split+centroid-nonovlonly,D1,34.70769685157003,38.72220196436364,20260909-1:split+centroid-m0.05-nonovlonly; 20260909-6:split+centroid-m0.05-nonovlonly; 20260915-6:split+centroid-m0.05-nonovlonly
+split+centroid-nonovlonly,R1,36.9720632690726,37.83147366742579,20260909-1:split+centroid-m0.05-nonovlonly; 20260909-6:split+centroid-m0.10-nonovlonly; 20260915-6:split+centroid-m0.05-nonovlonly
+ANY (incl. no-op MOSS),D1,36.84578755019457,38.72220196436364,20260909-1:split+centroid-m0.05-nonovlonly; 20260909-6:centroid-m0.05-nonovlonly; 20260915-6:split+centroid-m0.05-nonovlonly
+ANY (incl. no-op MOSS),R1,62.68123892934332,37.83147366742579,20260909-1:centroid-m0.05-nonovlonly; 20260909-6:merge-t0.7-campp; 20260915-6:centroid-m0.05-nonovlonly

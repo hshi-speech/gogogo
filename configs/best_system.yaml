@@ -1,0 +1,96 @@
+# Frozen parameters of the packaged best system `moss-r18__compose-insample` (--onebest: `moss-r14a__V7-F2-w3`) (docs/best_system_pipeline.md).
+# Nothing here is tuned at inference time. Values marked (checked) are constants inside the research modules:
+# the pipeline verifies at start-up that the module constant equals the value below and refuses to run otherwise
+# (they document the system; changing them here does not change the research code).  Values marked (passed) are
+# handed to the research functions / CLIs as arguments.
+system: moss-r18__compose-insample  # round 18; --onebest -> moss-r14a__V7-F2-w3; --no-vibevoice -> moss-fefuse__v6-F2-w3
+audio:
+  sample_rate: 16000          # every input is converted with mtasr.data.resample_16k (ffmpeg -ac 1 -ar 16000 s16)
+  channels: 1
+  min_channel_corr: 0.9       # multichannel input is downmixed only if every pair of channels correlates >= this on
+  channel_check_s: 180        # the first channel_check_s seconds; else REFUSED (two devices? process separately)
+moss:                         # stage 1: MOSS-Transcribe-Diarize, whole recording in one pass
+  model_id: OpenMOSS-Team/MOSS-Transcribe-Diarize
+  revision: 10304d926740cf5a5cee05a268086e3265197910
+  num_beams: 2                # (passed)
+  max_new_tokens: 40000       # (passed) a warning is logged when generation stops at this limit
+  dtype: bf16                 # (passed)
+  confidence: true            # (passed) teacher-forced token log-probs -> segment confidence
+  segments_system: moss__beam2
+  long_fallback:              # used ONLY if the audio is longer than long_audio_limit_s or the whole-file decode
+                              # stops at max_new_tokens (never on the dev recordings, 25.8-26.7 min, 13.8k-24.7k tokens)
+    long_audio_limit_s: 1920  # 32 min: longer files are not decoded whole-file
+    chunk_s: 600              # moss__chunk600 mode of moss_transcribe (R1-A4) ...
+    chunk_overlap_s: 30
+    num_beams: 1              # ... as decoded and validated in R1-A4 / R6-D (greedy)
+    # chunk speakers -> Nemotron speakers by per-chunk Hungarian co-occurrence (asr_ens.nemolink = r6d-link),
+    # then stages 3-5 unchanged. Dev evidence (R6-D): about 2 pp cpCER worse than the whole-file decode.
+nemotron:                     # stage 2: Nemotron-3-Diarization
+  model_id: nvidia/Nemotron-3-Diarization
+  mode: offline               # (passed)
+  threshold: 0.5              # (passed to nemotron_run; checked: diar_guided activity threshold, asr_ens2.dominance)
+  name: nemotron3
+speakers:                     # stage 3: M3 count-guided split/merge + ERes2Net-aug centroid re-attribution
+  config: M3-diar+c0.05       # (passed) diar_guided grid config: mode diar, post = centroid step
+  centroid_margin: 0.05       # (checked) margin of the centroid step inside diar_guided.m3(post="c")
+  min_segment_s: 0.6          # (checked) reattribute.MIN_S: min non-overlapped speech for embedding / moving
+  centroid_long_s: 1.5        # (checked) reattribute.LONG_S: segments used for centroids
+  vestigial_share: 0.01       # (checked) diar_guided.VEST
+  diar_min_share: 0.015       # (passed) m3 min_share: a Nemotron speaker with less than this share of Nemotron's speech
+                              # time is ignored by the speaker count. Research default 0.03; 0.015 here for test-set
+                              # safety (audit: 0.01-0.03 give byte-identical dev outputs; 0.05 merges away real speakers
+                              # with 3.3-4 % speech share). Untested opposite risk: a spurious tiny Nemotron channel
+                              # (1.5-3.3 %) could now cause a false split.
+  merge_guard:                # (passed) pre-registered robustness rule (F39, external validation): a MOSS speaker
+    enabled: true             # that M3 merges because Nemotron has no channel for it is merged only if its
+    min_centroid_cos: 0.70    # ERes2Net-aug centroid is this similar to the target's (same voice) or it holds
+    stray_char_share: 0.015   # < 1.5 % of the characters; otherwise it keeps its own label. Splits unchanged.
+  no_self_overlap_tol_s: 0.2  # (passed) only with --no-self-overlap (R3-C constraint, off by default)
+  embedder: iic/speech_eres2net_sv_zh-cn_16k-common   # ERes2Net-aug (reattr2.ERes2NetAugEmbedder)
+  embed_max_batch: 4          # (checked) reattr2_anchor.embed_aug default (same as the dev caches)
+text_rover:                   # stage 4: agreement char-ROVER on clean + dom80 segments
+  min_len_s: 1.0              # (checked) L = 1 s (asr_ens.b_targets default)
+  pad_s: 0.2                  # (checked) asr_ens.PAD crop padding
+  dom_thr: 0.8                # (passed to ovl_targets; checked: ovl_retx.s_set uses 0.8)
+  moss_weight: 1.5            # (passed) rover3w1.5
+  voter_weights: {FR: 1.0, QW: 1.0}   # (passed)
+  k_min: 1                    # (passed)
+  worker_batch: {fireredasr2: [8, 120], qwen3asr: [16, 240]}   # (checked) asr_ens.WORKER_BATCH
+text_fusion: nbest_cn         # (passed) DEFAULT nbest_cn (dev reproduction of moss-r18__compose-insample passed);
+                              # onebest = round 14 (1-best FireRed / Qwen3 voters); nbest_cn = round 18
+                              # (moss-r18__compose-insample: FireRed beam 5 and Qwen3 beam 5 5-best lists as character
+                              # confusion networks, posterior-weighted, in both text steps; VibeVoice 1-best; MOSS
+                              # weights 1.5 / 3 unchanged; r18 config CN-n5 for clean+dom80 and for S)
+fusion:                       # stage 5: multi-front-end fusion on the remaining overlapped segments
+  voters: v7                  # (passed) v6 = FireRed-AED + Qwen3-ASR x raw / WeSep-TSE / MossFormer2-sep;
+                              # v7 = v6 + VibeVoice-ASR v2 (r14 `a`, mapped onto Nemotron, abstains where uncovered)
+  moss_weight: 3              # (passed) F2-w3 / V7-F2-w3
+  min_dur_s: 1.0              # (checked) ovl_retx.MIN_DUR
+  crop_s: 0.3                 # (checked) ovl_retx.CROP
+  enrol_max_s: 40.0           # (checked) ovl_tse.ENR_MAX
+  enrol_min_seg_s: 1.0        # (checked) ovl_tse.ENR_MIN
+  enrol_single_share: 0.9     # (checked) ovl_tse.ENR_SINGLE
+  tse_window_s: 10.0          # (checked) ovl_retx.TSE_WIN
+  tse_overlap_s: 1.0          # (checked) ovl_retx.TSE_OVL
+  tse_checkpoint: envs/wesep_model (bsrnn_ecapa_vox1)
+  separator: alibabasglab/MossFormer2_SS_16K
+vibevoice:                    # stage 5 voter 7 (only with voters: v7 and without --no-vibevoice)
+  model_id: microsoft/VibeVoice-ASR-HF
+  revision: f22241c2062b3b25272bf117397e03d73381037a
+  repetition_penalty: 1.05    # (passed) v2 settings: loop recovery (moss default on) + rep. penalty 1.05, greedy
+  seed: 0                     # (passed) latent-noise seed
+  min_free_gb: 22             # (passed) GPU memory needed (peak about 19.5 GB per 26-min recording)
+  voter_weight: 1.0           # (checked) = r14.A_CONFIGS["V7-F2-w3"]
+asr_models:
+  fireredasr2: {hf: FireRedTeam/FireRedASR2-AED, venv: envs/fireredasr2/venv, model_dir: envs/models/FireRedASR2-AED}
+  qwen3asr: {hf: Qwen/Qwen3-ASR-1.7B, venv: envs/qwen3asr/venv, model_dir: envs/models/Qwen3-ASR-1.7B}
+venvs:
+  main: .venv                 # orchestration, ERes2Net-aug, WeSep, MossFormer2, all CPU decision steps
+  moss: envs/moss/venv
+  nemotron: envs/nemotron_diar/venv
+  vibevoice: envs/vibevoice/venv
+gpu:
+  oom_retries: 3              # a GPU stage that fails with CUDA OOM (other jobs on the shared GPU) is retried ...
+  oom_retry_wait_s: 120       # ... after this wait
+  min_free_gb_servers: 12     # --schedule stage-major: free GPU memory required before a stage's ASR servers start
+  min_free_gb_moss: 14        # wait (poll every 60 s) until this much GPU memory is free before MOSS (peak 12.35 GB)

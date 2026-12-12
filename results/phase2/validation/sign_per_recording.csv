@@ -1,0 +1,43 @@
+step,old,new,recording,device,delta_pp,n_windows
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260909-1_D1,D1,-0.3850750232372859,27
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260909-6_D1,D1,-0.1361841209314994,26
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260915-6_D1,D1,-0.3171247357293869,26
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260909-1_R1,R1,0.06639224538573894,27
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260909-6_R1,R1,-0.9124336102410459,26
+1 beam-2 decode,moss_transcribe_diarize,moss__beam2,20260915-6_R1,R1,0.03171247357293869,26
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260909-1_D1,D1,-1.8988182180321338,27
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260909-6_D1,D1,-11.16709791638295,26
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260915-6_D1,D1,0.0,26
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260909-1_R1,R1,0.1195060416943301,27
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260909-6_R1,R1,-5.270325480049026,26
+2 split + ERes2Net-aug centroids,moss__beam2,moss-reattr2-beam2__split_A-raw-cos-m0.05,20260915-6_R1,R1,0.0,26
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260909-1_D1,D1,0.0,27
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260909-6_D1,D1,-4.943483589813428,26
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260915-6_D1,D1,0.0,26
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260909-1_R1,R1,-4.514672686230249,27
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260909-6_R1,R1,0.0,26
+3 Nemotron M3 count + centroid,moss-reattr2-beam2__split_A-raw-cos-m0.05,moss-diarg__nemotron3__beam2__M3-diar+c0.05,20260915-6_R1,R1,-6.035940803382664,26
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260909-1_D1,D1,-0.2788474306201036,27
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260909-6_D1,D1,-0.2451314176766989,26
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260915-6_D1,D1,-0.23255813953488372,26
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260909-1_R1,R1,-0.30540432877439916,27
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260909-6_R1,R1,-0.40855236279449814,26
+4 clean-segment ROVER,moss-diarg__nemotron3__beam2__M3-diar+c0.05,moss-asrens__cleanrover__rover3w1.5-L1,20260915-6_R1,R1,0.11627906976744186,26
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260909-1_D1,D1,-0.2390120833886602,27
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260909-6_D1,D1,-0.2451314176766989,26
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260915-6_D1,D1,-0.6342494714587738,26
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260909-1_R1,R1,-0.039835347231443365,27
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260909-6_R1,R1,-0.3540787144218984,26
+4-ext dominated-overlap ROVER,moss-asrens__cleanrover__rover3w1.5-L1,moss-asrens2__ovldom__B-dom80,20260915-6_R1,R1,-0.021141649048625793,26
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260909-1_D1,D1,-0.5444164121630594,27
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260909-6_D1,D1,-0.7217758409369468,26
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260915-6_D1,D1,-0.2854122621564482,26
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260909-1_R1,R1,-0.34523967600584254,27
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260909-6_R1,R1,-0.7353942530300966,26
+5 cross-front-end fusion (F2-w3),moss-asrens2__ovldom__B-dom80,moss-fefuse__v6-F2-w3,20260915-6_R1,R1,-0.021141649048625793,26
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260909-1_D1,D1,-3.346169167441243,27
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260909-6_D1,D1,-17.458804303418223,26
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260915-6_D1,D1,-1.4693446088794926,26
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260909-1_R1,R1,-5.019253751161864,27
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260909-6_R1,R1,-7.680784420536566,26
+all: MOSS greedy -> adopted,moss_transcribe_diarize,moss-fefuse__v6-F2-w3,20260915-6_R1,R1,-5.930232558139535,26

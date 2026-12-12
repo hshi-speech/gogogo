@@ -1,0 +1,279 @@
+{
+ "source": "results/phase2/best_system_check",
+ "n_recordings": 6,
+ "recordings": [
+  "20260909-1_D1",
+  "20260909-1_R1",
+  "20260909-6_D1",
+  "20260909-6_R1",
+  "20260915-6_D1",
+  "20260915-6_R1"
+ ],
+ "metrics": {
+  "audio_s": {
+   "mean": 1569.2156666666667,
+   "min": 1547.073,
+   "max": 1601.702
+  },
+  "audio_input_channels": {
+   "mean": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_speakers_moss": {
+   "mean": 4.166666666666667,
+   "min": 4,
+   "max": 5
+  },
+  "n_speakers_final": {
+   "mean": 4.0,
+   "min": 4,
+   "max": 4
+  },
+  "n_speakers_nemotron": {
+   "mean": 4.0,
+   "min": 4,
+   "max": 4
+  },
+  "abs_diff_speakers_nemotron_vs_moss": {
+   "mean": 0.16666666666666666,
+   "min": 0,
+   "max": 1
+  },
+  "m3_segments_moved": {
+   "mean": 27.333333333333332,
+   "min": 0,
+   "max": 133
+  },
+  "centroid_moves": {
+   "mean": 39.166666666666664,
+   "min": 0,
+   "max": 111
+  },
+  "n_segments": {
+   "mean": 585.8333333333334,
+   "min": 347,
+   "max": 943
+  },
+  "speech_s_sum": {
+   "mean": 1558.3500000000001,
+   "min": 1482.3,
+   "max": 1611.6
+  },
+  "speech_s_union": {
+   "mean": 1405.5000000000002,
+   "min": 1273.2,
+   "max": 1492.7
+  },
+  "speech_frac_of_audio": {
+   "mean": 0.8956,
+   "min": 0.8217,
+   "max": 0.9573
+  },
+  "chars_total": {
+   "mean": 7470.833333333333,
+   "min": 6537,
+   "max": 8802
+  },
+  "self_overlap_s": {
+   "mean": 6.829999999999999,
+   "min": 0.0,
+   "max": 19.02
+  },
+  "self_overlap_frac": {
+   "mean": 0.00522,
+   "min": 0.0,
+   "max": 0.01493
+  },
+  "n_empty_text": {
+   "mean": 0.5,
+   "min": 0,
+   "max": 2
+  },
+  "n_duplicate_adjacent_same_speaker": {
+   "mean": 15.833333333333334,
+   "min": 1,
+   "max": 30
+  },
+  "n_echo_overlapping_other_speaker": {
+   "mean": 6.166666666666667,
+   "min": 0,
+   "max": 15
+  },
+  "chars_changed_step4_clean": {
+   "mean": 107.16666666666667,
+   "min": 58,
+   "max": 199
+  },
+  "frac_chars_changed_step4_clean": {
+   "mean": 0.014426666666666666,
+   "min": 0.00862,
+   "max": 0.0274
+  },
+  "chars_changed_step4_dom80": {
+   "mean": 91.83333333333333,
+   "min": 75,
+   "max": 142
+  },
+  "frac_chars_changed_step4_dom80": {
+   "mean": 0.012061666666666667,
+   "min": 0.00996,
+   "max": 0.01631
+  },
+  "chars_changed_step5_fusion": {
+   "mean": 239.5,
+   "min": 100,
+   "max": 354
+  },
+  "frac_chars_changed_step5_fusion": {
+   "mean": 0.03338666666666667,
+   "min": 0.01119,
+   "max": 0.05237
+  },
+  "chars_total_moss": {
+   "mean": 7585.833333333333,
+   "min": 6632,
+   "max": 8935
+  },
+  "wall_s.audio": {
+   "mean": 0.6499999999999999,
+   "min": 0.5,
+   "max": 0.7
+  },
+  "rtf.audio": {
+   "mean": 0.0004,
+   "min": 0.0003,
+   "max": 0.0005
+  },
+  "wall_s.moss": {
+   "mean": 630.7283333333332,
+   "min": 442.41,
+   "max": 911.28
+  },
+  "rtf.moss": {
+   "mean": 0.4028,
+   "min": 0.2837,
+   "max": 0.5882
+  },
+  "wall_s.nemotron": {
+   "mean": 4.7666666666666675,
+   "min": 4.6,
+   "max": 4.9
+  },
+  "rtf.nemotron": {
+   "mean": 0.00305,
+   "min": 0.0029,
+   "max": 0.0032
+  },
+  "wall_s.moss_link": {
+   "mean": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "rtf.moss_link": {
+   "mean": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "wall_s.embed": {
+   "mean": 11.533333333333331,
+   "min": 10.5,
+   "max": 13.3
+  },
+  "rtf.embed": {
+   "mean": 0.007333333333333333,
+   "min": 0.0067,
+   "max": 0.0086
+  },
+  "wall_s.speakers": {
+   "mean": 0.5,
+   "min": 0.5,
+   "max": 0.5
+  },
+  "rtf.speakers": {
+   "mean": 0.0003,
+   "min": 0.0003,
+   "max": 0.0003
+  },
+  "wall_s.asr_seg": {
+   "mean": 0.19999999999999998,
+   "min": 0.2,
+   "max": 0.2
+  },
+  "rtf.asr_seg": {
+   "mean": 0.0001,
+   "min": 0.0001,
+   "max": 0.0001
+  },
+  "wall_s.text_rover": {
+   "mean": 0.2333333333333333,
+   "min": 0.2,
+   "max": 0.3
+  },
+  "rtf.text_rover": {
+   "mean": 0.00013333333333333334,
+   "min": 0.0001,
+   "max": 0.0002
+  },
+  "wall_s.fe_extract": {
+   "mean": 144.26666666666668,
+   "min": 69.3,
+   "max": 251.3
+  },
+  "rtf.fe_extract": {
+   "mean": 0.09183333333333334,
+   "min": 0.0444,
+   "max": 0.1572
+  },
+  "wall_s.fe_asr": {
+   "mean": 0.19999999999999998,
+   "min": 0.2,
+   "max": 0.2
+  },
+  "rtf.fe_asr": {
+   "mean": 0.0001,
+   "min": 0.0001,
+   "max": 0.0001
+  },
+  "wall_s.asr_nbest": {
+   "mean": 0.2833333333333333,
+   "min": 0.2,
+   "max": 0.3
+  },
+  "rtf.asr_nbest": {
+   "mean": 0.00018333333333333334,
+   "min": 0.0001,
+   "max": 0.0002
+  },
+  "wall_s.vibevoice": {
+   "mean": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "rtf.vibevoice": {
+   "mean": 0.0,
+   "min": 0.0,
+   "max": 0.0
+  },
+  "wall_s.fusion": {
+   "mean": 1.0,
+   "min": 0.8,
+   "max": 1.2
+  },
+  "rtf.fusion": {
+   "mean": 0.0006333333333333333,
+   "min": 0.0005,
+   "max": 0.0008
+  },
+  "wall_s.total": {
+   "mean": 794.3666666666667,
+   "min": 529.7,
+   "max": 1088.3
+  },
+  "rtf.total": {
+   "mean": 0.5069666666666667,
+   "min": 0.3397,
+   "max": 0.7024
+  }
+ }
+}

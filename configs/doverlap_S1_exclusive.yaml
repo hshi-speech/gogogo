@@ -1,0 +1,18 @@
+# DOVER-Lap fusion of cached auto-count RTTMs (no diarization model is run); see mtasr/diarization/doverlap.py
+# run: python -m mtasr.cli run --all --config configs/doverlap_S1_exclusive.yaml --run-name doverlap-S1-exclusive__paraformer__none
+diarizer:
+  name: doverlap
+  kwargs:
+    systems: [pyannote31__paraformer__none, pyannote_community1__paraformer__none, pyannote_community1_exclusive__paraformer__none]
+    label_mapping: hungarian
+    weight_type: rank        # rank | custom (then custom_weight: [..] per system) | norm
+    dover_weight: 0.1
+    gaussian_filter_std: 0.5
+    exclusive: true
+asr:
+  name: paraformer
+  kwargs: {batch_size: 32}
+separator: {name: none, kwargs: {}}
+num_speakers: auto
+segments: {max_gap: 0.5, max_len: 30.0, min_len: 0.2}
+out: results

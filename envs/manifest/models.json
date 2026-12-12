@@ -1,0 +1,528 @@
+{
+ "models": [
+  {
+   "name": "moss",
+   "kind": "hf",
+   "repo": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
+   "revision": "10304d926740cf5a5cee05a268086e3265197910",
+   "path": "~/.cache/huggingface/hub/models--OpenMOSS-Team--MOSS-Transcribe-Diarize/snapshots/10304d926740cf5a5cee05a268086e3265197910",
+   "present": true,
+   "files": {
+    "added_tokens.json": {
+     "size": 707,
+     "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    "chat_template.jinja": {
+     "size": 4762,
+     "sha256": "8641466a16b184ebaf7c4903391e607cfd532ab937e81a64120628ab79d827f4"
+    },
+    "config.json": {
+     "size": 2335,
+     "sha256": "2b2b7a6e61334152bdd7ecf8a4da3073b4940a097e193d1d2b22093e77535234"
+    },
+    "configuration_moss_transcribe_diarize.py": {
+     "size": 2663,
+     "sha256": "b4d12b0f4609af69b61c2fe3aa5fbaf476af22278369e4540745bc47d1d37892"
+    },
+    "generation_config.json": {
+     "size": 107,
+     "sha256": "e53a4b3ce4f944230cf1ca8fed0c42f4ff0d8c1443eaf98b5315d987334dd9e4"
+    },
+    "merges.txt": {
+     "size": 1671853,
+     "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model-00000-of-00001.safetensors": {
+     "size": 1817113576,
+     "sha256": "9a0ceb4ab7330357db3ff583dba8d83625d5b733b00e1d55d6970e11b07026c4"
+    },
+    "model.safetensors.index.json": {
+     "size": 65401,
+     "sha256": "0345ac5d8f360abe4e9adadb5fecd38e7730052b75f64bb58182818b1544cc36"
+    },
+    "modeling_moss_transcribe_diarize.py": {
+     "size": 15101,
+     "sha256": "a01da90fe1f7cb88942b8c56f443e7b4ecd307ed4b4c356ac08d7503dd7422c1"
+    },
+    "preprocessor_config.json": {
+     "size": 315,
+     "sha256": "ba2e601484abc80f4cded977f9a4fd4a53175b7d35c2f2511f0cfc3a32ad2499"
+    },
+    "processing_moss_transcribe_diarize.py": {
+     "size": 10975,
+     "sha256": "6f228d22d9379e2f6a6830b18ce7336b22da8267547e96e65545d871d7f48766"
+    },
+    "processor_config.json": {
+     "size": 292,
+     "sha256": "a978c2dd54a65b576c3dae4b654fe9bcbac1184c6db2df0afb2c90fcdc872ae7"
+    },
+    "special_tokens_map.json": {
+     "size": 613,
+     "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    "tokenizer.json": {
+     "size": 11423222,
+     "sha256": "bcf03774334462d6e34b5005cb11120a62275f146ee2953e68731ecdbce84fbb"
+    },
+    "tokenizer_config.json": {
+     "size": 503,
+     "sha256": "61d04c96104177240688396655ae3f7cf38ce2ea036db867a1d2b6883e27c3d5"
+    },
+    "vocab.json": {
+     "size": 2776833,
+     "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+   }
+  },
+  {
+   "name": "nemotron",
+   "kind": "hf",
+   "repo": "nvidia/Nemotron-3-Diarization",
+   "revision": "52a432672732425e4c19765b9fec9b5810e6f4ba",
+   "path": "~/.cache/huggingface/hub/models--nvidia--Nemotron-3-Diarization/snapshots/52a432672732425e4c19765b9fec9b5810e6f4ba",
+   "present": true,
+   "files": {
+    "config.json": {
+     "size": 1458,
+     "sha256": "dd795ec07ffa09acf18d231aa3fa8642aa5c521760953754e02559a7413b6873"
+    },
+    "model.safetensors": {
+     "size": 396954592,
+     "sha256": "c074d86335b3b794f8fa5edc25594558f128bdb3914d27806a3a5a2e44963cb6"
+    },
+    "processor_config.json": {
+     "size": 623,
+     "sha256": "91726746788a024a2f0f2f699a6c3667f0d74e6a0e9288fc44fe3018e23af68e"
+    }
+   }
+  },
+  {
+   "name": "vibevoice",
+   "kind": "hf",
+   "repo": "microsoft/VibeVoice-ASR-HF",
+   "revision": "f22241c2062b3b25272bf117397e03d73381037a",
+   "path": "~/.cache/huggingface/hub/models--microsoft--VibeVoice-ASR-HF/snapshots/f22241c2062b3b25272bf117397e03d73381037a",
+   "present": true,
+   "files": {
+    "README.md": {
+     "size": 21790,
+     "sha256": "0dd08a10759eb29dea227c17b763a1db111853a1a73be7c8de2efaadf6784ed5"
+    },
+    "chat_template.jinja": {
+     "size": 1243,
+     "sha256": "facaa74472ce1cc68fd19be60062e202ec5ce8b7b87c28a28a7d27f6adfef58d"
+    },
+    "config.json": {
+     "size": 2920,
+     "sha256": "89e5f9e4932e72cd8ace355e80b8c5c0e4ac6f6a92e97bf47e8b8ffdca1035e0"
+    },
+    "generation_config.json": {
+     "size": 281,
+     "sha256": "0d18916d2ae79a3cebc7b05d99fd66203c6180a64dfeb4586856c104bcd46e32"
+    },
+    "model-00001-of-00008.safetensors": {
+     "size": 2488346304,
+     "sha256": "580189757a1c737ecc6fad16e633b922bc73220268356e31362c24365f081095"
+    },
+    "model-00002-of-00008.safetensors": {
+     "size": 2389316008,
+     "sha256": "65e419d28fc8c87d6938ec611c7b425b38e391c80a2df59c2b4935f6fd65c7c2"
+    },
+    "model-00003-of-00008.safetensors": {
+     "size": 2466376400,
+     "sha256": "30f574c764550d26c654cc3f5dd000b90b0c3305db955267c577001c1013fdf7"
+    },
+    "model-00004-of-00008.safetensors": {
+     "size": 2466376432,
+     "sha256": "8fa3d9350f0a8cc97524617ff582e451159bfdba2ef0b2e372a627518ef681b1"
+    },
+    "model-00005-of-00008.safetensors": {
+     "size": 2499431160,
+     "sha256": "5015ecacc86d897d20d5e42ba52ef83355d42f587d3b158ff897ec94847bd083"
+    },
+    "model-00006-of-00008.safetensors": {
+     "size": 1831435704,
+     "sha256": "7463d75607185c118925cea6a60a5698aaa6f428e626bcee774572bdc28ef55d"
+    },
+    "model-00007-of-00008.safetensors": {
+     "size": 2482226384,
+     "sha256": "b52aa2fab9640bcac5201a278f540b018c439ed4e99516d9ff30ea1ae399525e"
+    },
+    "model-00008-of-00008.safetensors": {
+     "size": 37262376,
+     "sha256": "a66ced85b619507e1970dc51be45786ff55803ccc63658765e412ea23d9a8ace"
+    },
+    "model.safetensors.index.json": {
+     "size": 91965,
+     "sha256": "c807b82f9bb711f0fd3cc9cc138abccb3bcb1e27a002605cc4fbb3c113d322f3"
+    },
+    "processor_config.json": {
+     "size": 537,
+     "sha256": "918e2554dde40a1558a2c9c5f1ae4e077b594c00c14276f776ad67c73a2eb6a6"
+    },
+    "tokenizer.json": {
+     "size": 11421892,
+     "sha256": "3fd169731d2cbde95e10bf356d66d5997fd885dd8dbb6fb4684da3f23b2585d8"
+    },
+    "tokenizer_config.json": {
+     "size": 714,
+     "sha256": "64029a57ca4f977c2f50fe95dda323a923d4b5f9e31836257610c0362c8e683c"
+    }
+   }
+  },
+  {
+   "name": "mossformer2_ss16k",
+   "kind": "hf",
+   "repo": "alibabasglab/MossFormer2_SS_16K",
+   "revision": "407cb030cd66340918ebb6c8cc63b18f8592cdbe",
+   "path": "~/.cache/huggingface/hub/models--alibabasglab--MossFormer2_SS_16K/snapshots/407cb030cd66340918ebb6c8cc63b18f8592cdbe",
+   "present": true,
+   "files": {
+    ".gitattributes": {
+     "size": 1519,
+     "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "README.md": {
+     "size": 345,
+     "sha256": "f43ca6b52db24028a287e44f38525929ec97bce7c0036af9ef9e836d9c9b90a1"
+    },
+    "last_best_checkpoint": {
+     "size": 24,
+     "sha256": "315744c841441f8831cb2f896e06102b4d864776bf272febaa30c639c903e1c0"
+    },
+    "last_best_checkpoint.pt": {
+     "size": 670353271,
+     "sha256": "00a3a48bda492db1e829b85dd443f8f43a43039a3e90f1a24962ea9caf14a11a"
+    }
+   }
+  },
+  {
+   "name": "fireredasr2_aed",
+   "kind": "hf-local",
+   "repo": "FireRedTeam/FireRedASR2-AED",
+   "revision": "2304afed56eacfee6256dee5937ed22ffa0b64ec",
+   "path": "~/mt-asr/envs/models/FireRedASR2-AED",
+   "present": true,
+   "files": {
+    ".cache/huggingface/.gitignore": {
+     "size": 1,
+     "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    ".cache/huggingface/CACHEDIR.TAG": {
+     "size": 191,
+     "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d"
+    },
+    ".cache/huggingface/download/.gitattributes.metadata": {
+     "size": 100,
+     "sha256": "f6b2abff73845213f2a0406b6b59ca06a69f9262307063cfbc7bc9280c45196a"
+    },
+    ".cache/huggingface/download/README.md.metadata": {
+     "size": 100,
+     "sha256": "69eb87f94d3fcc17eea839f6d4e0ca4da9e0c571ad78ae7d1a68b199576f9ac3"
+    },
+    ".cache/huggingface/download/cmvn.ark.metadata": {
+     "size": 101,
+     "sha256": "c76992fe28df8ac2ac7c31aba383ddcc7977f8b4029e29a19d547bcfc89a36b6"
+    },
+    ".cache/huggingface/download/config.yaml.metadata": {
+     "size": 100,
+     "sha256": "f46188f36b1df16fffd81cc081ef2dc3542772a1c60df6350a4cd69c89709abe"
+    },
+    ".cache/huggingface/download/dict.txt.metadata": {
+     "size": 101,
+     "sha256": "3b367b8f35c83cf91009868a8155403fe0e93b89c46065b88dbe684b5fa24c08"
+    },
+    ".cache/huggingface/download/model.pth.tar.metadata": {
+     "size": 124,
+     "sha256": "58d4886603c73dff404fb4345585a95d8b66f6601b58cbd922702c67ff4e6eea"
+    },
+    ".cache/huggingface/download/train_bpe1000.model.metadata": {
+     "size": 125,
+     "sha256": "b0ea11fb95b22439fcf31c555bf2c97b79007137c795ef07fdcdd43342d39610"
+    },
+    ".cache/huggingface/trees/2304afed56eacfee6256dee5937ed22ffa0b64ec.json": {
+     "size": 1122,
+     "sha256": "2c7b06998c7b89fbfd7917992c37d286a4130a13e4325fc5aeb33e3a204b66d1"
+    },
+    ".gitattributes": {
+     "size": 1519,
+     "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "README.md": {
+     "size": 3137,
+     "sha256": "53fedc7d3cb8ae87845862d4d5fb94ba32a4f320cbe46393c93b05dd3d1c2e22"
+    },
+    "cmvn.ark": {
+     "size": 1311,
+     "sha256": "6efba6105429d1630c05d818d956bfe4edfad37a04b3b27bb5a029b9adb37945"
+    },
+    "config.yaml": {
+     "size": 0,
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dict.txt": {
+     "size": 79172,
+     "sha256": "1bc613de2112d257e61a349c3e72d1b1a9cf19c33d3ca954197ad2171e5ea07b"
+    },
+    "model.pth.tar": {
+     "size": 4731558506,
+     "sha256": "4677cbd30988d63ed3e777f6a42a1e5260a3865317f6e15e488bef40954f7054"
+    },
+    "train_bpe1000.model": {
+     "size": 251707,
+     "sha256": "473bbc157cb4eade2059b30a3c877a1c29bd50cadbfbed869ae36eeade7fee07"
+    }
+   }
+  },
+  {
+   "name": "qwen3_asr_1.7b",
+   "kind": "hf-local",
+   "repo": "Qwen/Qwen3-ASR-1.7B",
+   "revision": "7278e1e70fe206f11671096ffdd38061171dd6e5",
+   "path": "~/mt-asr/envs/models/Qwen3-ASR-1.7B",
+   "present": true,
+   "files": {
+    ".cache/huggingface/.gitignore": {
+     "size": 1,
+     "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    ".cache/huggingface/download/.gitattributes.metadata": {
+     "size": 101,
+     "sha256": "1d57f545c2aab5b1e1d384b5ae9d1492ddf7327ad23b376cb4d6d24a826300ab"
+    },
+    ".cache/huggingface/download/README.md.metadata": {
+     "size": 100,
+     "sha256": "b4adb6b3071b9a2bdfca071cc53bd7c8e699c02303693e3ad61f0763feb492df"
+    },
+    ".cache/huggingface/download/chat_template.json.metadata": {
+     "size": 100,
+     "sha256": "0bdd186cc8d8ead97bb78fccf5f24b930b210b6192871ec30c42419065d83b11"
+    },
+    ".cache/huggingface/download/config.json.metadata": {
+     "size": 101,
+     "sha256": "83a46f0967ef9c335f5896e6d5ac367e9135420890c2600cd9e642eb694728af"
+    },
+    ".cache/huggingface/download/generation_config.json.metadata": {
+     "size": 101,
+     "sha256": "232ae57f1e42fe289865686e56d66e9fd9d6a0b2c6473a0c8b78e67f8f819fe7"
+    },
+    ".cache/huggingface/download/merges.txt.metadata": {
+     "size": 101,
+     "sha256": "8c4a13b1a01e619562a46ee880eeec9120b696184d6af80d7fffa6800e169644"
+    },
+    ".cache/huggingface/download/model-00001-of-00002.safetensors.metadata": {
+     "size": 124,
+     "sha256": "9ddab44fc3078cd00fd12a66b2b7cf803a5ce3965945c4549102d45e22278c12"
+    },
+    ".cache/huggingface/download/model-00002-of-00002.safetensors.metadata": {
+     "size": 125,
+     "sha256": "951a94a66c676f89baaedfde2dc5c87fafafbcea8b8389797b0803a91b367989"
+    },
+    ".cache/huggingface/download/model.safetensors.index.json.metadata": {
+     "size": 101,
+     "sha256": "6c8df17707ae11b5f7139b919b434f967022a043a5f3745f6c161bf2c5057d60"
+    },
+    ".cache/huggingface/download/preprocessor_config.json.metadata": {
+     "size": 101,
+     "sha256": "147a6fae3f7707fa05fc1e3cdd440f741a7ad90a1c90fbe587e36da06e07703c"
+    },
+    ".cache/huggingface/download/tokenizer_config.json.metadata": {
+     "size": 101,
+     "sha256": "fd7cf5d9a8ef9124e121087d0acbf0f1e5f43d1c326bdfe01f3dd9ef2ad97598"
+    },
+    ".cache/huggingface/download/vocab.json.metadata": {
+     "size": 100,
+     "sha256": "da02c699815c453363de5ae894bbfdb61df0121f76b337c3dff703bcd650352e"
+    },
+    ".gitattributes": {
+     "size": 1519,
+     "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    "README.md": {
+     "size": 57456,
+     "sha256": "5058416891bc47a2051557765997e8c42f8eb78a0e33c3e775bd17d4b0ba4d50"
+    },
+    "chat_template.json": {
+     "size": 1161,
+     "sha256": "75a8cfca24f00de72d796fbfed6858fc9614ef3dabd8696684cc3bc03a9c58ff"
+    },
+    "config.json": {
+     "size": 6194,
+     "sha256": "2e74a751548b8ad7d7526d29365ad8144c345d8b412b1152d25dc6698452712f"
+    },
+    "generation_config.json": {
+     "size": 142,
+     "sha256": "1da527824d81e07118facff437e03f2e24a23311e3bdeb2368973fe77e5f275c"
+    },
+    "merges.txt": {
+     "size": 1671853,
+     "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    "model-00001-of-00002.safetensors": {
+     "size": 4220320824,
+     "sha256": "a4cd1f1a04d90b757dc7f7dd26254e69a013b19e80efe590a83c6a3bde8608d6"
+    },
+    "model-00002-of-00002.safetensors": {
+     "size": 478200688,
+     "sha256": "6e0b9d9e09e2e0238e7ef3cc8a484ab387e91b90f1900bedf88bc92d7929ccfc"
+    },
+    "model.safetensors.index.json": {
+     "size": 64821,
+     "sha256": "f994739fe38e5210b9e3e8ce6c6307315e2ceac3cb630e7b7414d69dce520f60"
+    },
+    "preprocessor_config.json": {
+     "size": 330,
+     "sha256": "45e120a4eda2c20c5d7f2ea9354e63536bf35e27aa573fb7cdf78017b378770d"
+    },
+    "tokenizer_config.json": {
+     "size": 12487,
+     "sha256": "4942d005604266809309cabc9f4e9cb89ce855d59b14681fdc0e1cc62ea26c4c"
+    },
+    "vocab.json": {
+     "size": 2776833,
+     "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+   }
+  },
+  {
+   "name": "eres2net_aug",
+   "kind": "modelscope",
+   "repo": "iic/speech_eres2net_sv_zh-cn_16k-common",
+   "revision": "master",
+   "path": "~/.cache/modelscope/hub/models/iic/speech_eres2net_sv_zh-cn_16k-common",
+   "present": true,
+   "files": {
+    ".mdl": {
+     "size": 62,
+     "sha256": "af3223ade64bf79e5ae5111db89b18221fd22dc054ea82326cfc0618c15cc02f"
+    },
+    ".msc": {
+     "size": 499,
+     "sha256": "5560b2ee377b2b68ccdda70bda8e363080be3ffc137b3c16f56756aa5ff911ae"
+    },
+    ".mv": {
+     "size": 36,
+     "sha256": "d857b0843a8f38b84dfdb6ae67e1caf5c0faadf1b8131b0e6bca6ae762b8fe24"
+    },
+    "README.md": {
+     "size": 5432,
+     "sha256": "f810614ecae3d3323cde6817f69e7762c445c87e96da5a9a1f54946768e06175"
+    },
+    "configuration.json": {
+     "size": 356,
+     "sha256": "2bf72a14b52750eba9dfe94dac403605cc02938d2d05fe2334cff099d104cd43"
+    },
+    "examples/speaker1_a_cn_16k.wav": {
+     "size": 118932,
+     "sha256": "5f20ce0ddc378ca3239d3ce864b1142726a46a1221ae553912e4e142045df58b"
+    },
+    "examples/speaker1_b_cn_16k.wav": {
+     "size": 157058,
+     "sha256": "20745dc08a4281894d146140b99b9ef7417ac681119b7f7202f553cdf1a85f65"
+    },
+    "examples/speaker2_a_cn_16k.wav": {
+     "size": 170028,
+     "sha256": "8a6cffa452df32ef10503f7992f22ffcdd7f16c4e0273d13311bc5cdcb13abf4"
+    },
+    "pretrained_eres2net_aug.ckpt": {
+     "size": 221210095,
+     "sha256": "ad78a02cab9dc23385c3fe235d1c3a370c0bd89ef192d0250546b370b0b8f227"
+    }
+   }
+  },
+  {
+   "name": "eres2netv2 (degraded speaker path only)",
+   "kind": "modelscope",
+   "repo": "iic/speech_eres2netv2_sv_zh-cn_16k-common",
+   "revision": "master",
+   "path": "~/.cache/modelscope/hub/models/iic/speech_eres2netv2_sv_zh-cn_16k-common",
+   "present": true,
+   "files": {
+    ".mdl": {
+     "size": 64,
+     "sha256": "4cfdff343e0896ac617c2d5c444ffc148eae002fdf684853eb2253dd58199023"
+    },
+    ".msc": {
+     "size": 497,
+     "sha256": "d94b003321d53e0f24892e7db7a8f901134dcc32fc6829b505525145acc59deb"
+    },
+    ".mv": {
+     "size": 36,
+     "sha256": "2ba53887343ef499cde1b2f1decb5d30f2b51ea819cdea1c3155e0a06539002b"
+    },
+    "README.md": {
+     "size": 4711,
+     "sha256": "4f8f2ccb5ecb05a3a918ad08523c6005ba0f44f78bf31cbe8a3b6253b870f4e9"
+    },
+    "configuration.json": {
+     "size": 464,
+     "sha256": "836a1a502af67e729a7703433fa0b56ecf54edefe417c1c9d18593691eba9197"
+    },
+    "examples/speaker1_a_cn_16k.wav": {
+     "size": 118932,
+     "sha256": "5f20ce0ddc378ca3239d3ce864b1142726a46a1221ae553912e4e142045df58b"
+    },
+    "examples/speaker1_b_cn_16k.wav": {
+     "size": 157058,
+     "sha256": "20745dc08a4281894d146140b99b9ef7417ac681119b7f7202f553cdf1a85f65"
+    },
+    "examples/speaker2_a_cn_16k.wav": {
+     "size": 170028,
+     "sha256": "8a6cffa452df32ef10503f7992f22ffcdd7f16c4e0273d13311bc5cdcb13abf4"
+    },
+    "pretrained_eres2netv2.ckpt": {
+     "size": 71768231,
+     "sha256": "0eb4057106b2573dd7b132cf0c36273ab29afd192c1610f80baa9c556dbb963c"
+    }
+   }
+  },
+  {
+   "name": "wesep_bsrnn_ecapa_vox1",
+   "kind": "url",
+   "repo": "https://www.modelscope.cn/datasets/wenet/wesep_pretrained_models/resolve/master/bsrnn_ecapa_vox1.tar.gz",
+   "revision": "-",
+   "path": "~/mt-asr/envs/wesep_model",
+   "present": true,
+   "files": {
+    "avg_model.pt": {
+     "size": 282633800,
+     "sha256": "3d0502171eab31b7cf25835f35d1969b415bb95f2ac52e2c5e2a743ebd8f90e5"
+    },
+    "bsrnn_ecapa_vox1.tar.gz": {
+     "size": 261570027,
+     "sha256": "a129b8247e47a2a2fe7407768c69a55c0f97433ba1016c943e9afa1ad2414ffb"
+    },
+    "config.yaml": {
+     "size": 2058,
+     "sha256": "3bd99d6029a837f9db4a6e57e2cd7bf2f9af226dc3be95ae9862d34af628530d"
+    }
+   }
+  }
+ ],
+ "git": [
+  {
+   "name": "moss_src",
+   "url": "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize.git",
+   "path": "~/mt-asr/envs/moss/src",
+   "commit": "79c675f0670cc2f824bcbcdd98263704f40f1f7e"
+  },
+  {
+   "name": "fireredasr2_src",
+   "url": "https://github.com/FireRedTeam/FireRedASR2S.git",
+   "path": "~/mt-asr/envs/fireredasr2/src",
+   "commit": "4e7d9aaf4482a47cec1724807026b9b151926eb5"
+  },
+  {
+   "name": "wesep",
+   "url": "https://github.com/wenet-e2e/wesep.git",
+   "path": "~/mt-asr/envs/wesep_src/repo",
+   "commit": "4c899c49c300a83f9cfd0d06a4acde7894abae0c"
+  },
+  {
+   "name": "wespeaker",
+   "url": "https://github.com/wenet-e2e/wespeaker.git",
+   "path": "~/mt-asr/envs/wesep_src/wespeaker",
+   "commit": "58071902625ae6b072befda2932a38e9b38d5f26"
+  }
+ ]
+}

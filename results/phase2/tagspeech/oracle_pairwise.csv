@@ -1,0 +1,7 @@
+other,recording,cpCER_base,cpCER_other,ORACLE_best2,ORACLE_best2_ovl_only,ORACLE_best2_nonovl_only,other_better_ovl_windows_%,other_better_nonovl_windows_%,n_ovl_windows,n_nonovl_windows
+tagspeech_asr,20260909-1_D1,31.68,100.76,32.47,31.88,32.27,5.2,10.7,500,317
+tagspeech_asr,20260909-1_R1,32.57,110.38,31.54,31.38,32.72,6.0,6.0,500,317
+tagspeech_asr,20260909-6_D1,64.25,109.81,55.62,56.08,63.31,17.7,16.0,600,119
+tagspeech_asr,20260909-6_R1,60.0,112.49,54.6,55.29,58.83,17.3,10.9,600,119
+tagspeech_asr,20260915-6_D1,20.23,60.52,20.2,20.2,20.23,0.7,0.0,401,24
+tagspeech_asr,20260915-6_R1,20.92,50.8,19.64,19.64,20.92,4.0,0.0,401,24

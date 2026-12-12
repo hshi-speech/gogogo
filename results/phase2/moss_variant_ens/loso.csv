@@ -1,0 +1,8 @@
+loso_family,pool,n_configs,D1_LOSO,R1_LOSO,selected (held-out session: config)
+LOSO:selection-criterion-tta11,tta11,5,34.90225954306847,32.749801975936535,20260909-1: sel__sil-max-tta11; 20260909-6: sel__intra-inter-max-tta11; 20260915-6: sel__intra-inter-max-tta11
+LOSO:voting:vote-only-tta11,tta11,6,38.900238835955655,35.77745796192326,20260909-1: vote-only[w1-tm]-tta11; 20260909-6: vote-only[w1-tm]-tta11; 20260915-6: vote-only[w1-tm]-tta11
+LOSO:voting:vote-post-tta11,tta11,6,35.135064648520455,34.08741501030865,20260909-1: vote-post[w1-tm]-tta11; 20260909-6: vote-post[w1-tm]-tta11; 20260915-6: vote-post[w1-tm]-tta11
+LOSO:voting:vote-pre-tta11,tta11,6,35.21257561339764,34.44183368774656,20260909-1: vote-pre[w1-tm]-tta11; 20260909-6: vote-pre[w1.5-tm]-tta11; 20260915-6: vote-pre[w1-tm]-tta11
+LOSO:all-greedy-base-voting+current-best-tta11,tta11,19,35.22585406247479,34.45511213682371,20260909-1: vote-post[w1-tm]-tta11; 20260909-6: vote-pre[w1.5-tm]-tta11; 20260915-6: vote-post[w1-tm]-tta11
+LOSO:ra-variant,,11,35.186152892709295,32.784605268205866,20260909-1: ra__peaknorm; 20260909-6: ra__wpe10_blk60; 20260915-6: ra__peaknorm
+LOSO:iters(m0.05),,3,34.70769685157003,36.572589847673534,"20260909-1: iter-centroid[m0.05,it3]; 20260909-6: ra__greedy; 20260915-6: iter-centroid[m0.05,it3]"

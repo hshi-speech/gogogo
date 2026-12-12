@@ -1,0 +1,25 @@
+family,heldout,selected,cpCER_D1,cpCER_R1
+merge-gated (sil) + no-op,20260909-1,"mergeG[sil>=0.1,t0.5]",33.713982206878235,32.59859248439782
+merge-gated (sil) + no-op,20260909-6,"mergeG[sil>=0.4,t0.5]",64.2516682554814,60.00272368241863
+merge-gated (sil) + no-op,20260915-6,noop(MOSS),20.232558139534884,20.91966173361522
+merge-gated (ratio) + no-op,20260909-1,"mergeG[ratio>=1.0,t0.5]",33.713982206878235,32.59859248439782
+merge-gated (ratio) + no-op,20260909-6,"mergeG[ratio>=2.5,t0.5]",64.2516682554814,60.00272368241863
+merge-gated (ratio) + no-op,20260915-6,noop(MOSS),20.232558139534884,20.91966173361522
+merge-gated (sil|ratio) + no-op,20260909-1,"mergeG[sil>=0.1,t0.5]",33.713982206878235,32.59859248439782
+merge-gated (sil|ratio) + no-op,20260909-6,"mergeG[sil>=0.4,t0.5]",64.2516682554814,60.00272368241863
+merge-gated (sil|ratio) + no-op,20260915-6,noop(MOSS),20.232558139534884,20.91966173361522
+hybrid (sil) incl. no-merge,20260909-1,"split+mergeG[sil>=0.1,t0.5]+centroid-m0",33.51480547072102,32.61187093347497
+hybrid (sil) incl. no-merge,20260909-6,"split+mergeG[sil>=0.0,t0.7]+centroid-m0.05",62.05910390848427,58.80430341822144
+hybrid (sil) incl. no-merge,20260915-6,"split+mergeG[sil>=0.1,t0.7]+centroid-m0",20.3276955602537,15.042283298097251
+hybrid (ratio) incl. no-merge,20260909-1,"split+mergeG[ratio>=1.0,t0.5]+centroid-m0",33.51480547072102,32.61187093347497
+hybrid (ratio) incl. no-merge,20260909-6,"split+mergeG[ratio>=0.5,t0.7]+centroid-m0.05",62.05910390848427,58.80430341822144
+hybrid (ratio) incl. no-merge,20260915-6,"split+mergeG[ratio>=1.0,t0.7]+centroid-m0",20.3276955602537,15.042283298097251
+hybrid (sil|ratio) incl. no-merge,20260909-1,"split+mergeG[sil>=0.1,t0.5]+centroid-m0",33.51480547072102,32.61187093347497
+hybrid (sil|ratio) incl. no-merge,20260909-6,"split+mergeG[sil>=0.0,t0.7]+centroid-m0.05",62.05910390848427,58.80430341822144
+hybrid (sil|ratio) incl. no-merge,20260915-6,"split+mergeG[sil>=0.1,t0.7]+centroid-m0",20.3276955602537,15.042283298097251
+"split+centroid only (no merge), m grid",20260909-1,split+centroid-m0,29.889788872659672,32.837604567786485
+"split+centroid only (no merge), m grid",20260909-6,split+centroid-m0.1,55.685687048890095,57.15647555495029
+"split+centroid only (no merge), m grid",20260915-6,split+centroid-m0,20.3276955602537,21.109936575052853
+ALL T2 (+no-op MOSS),20260909-1,"split+mergeG[sil>=0.1,t0.5]+centroid-m0",33.51480547072102,32.61187093347497
+ALL T2 (+no-op MOSS),20260909-6,"split+mergeG[sil>=0.0,t0.7]+centroid-m0.05",62.05910390848427,58.80430341822144
+ALL T2 (+no-op MOSS),20260915-6,"split+mergeG[sil>=0.1,t0.7]+centroid-m0",20.3276955602537,15.042283298097251
